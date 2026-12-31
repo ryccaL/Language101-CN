@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Study online](https://ryccal.github.io/Language101-CN/) · [Offline HTML](https://github.com/ryccaL/Language101-CN/raw/refs/heads/main/index.html) · [Printable PDF](Rongsheng-Fuzhou-101.pdf)
 
-A series for learning regional varieties of Chinese and other languages through Mandarin. The first course introduces urban Fuzhou speech, a variety of Eastern Min. The lessons and interface are in Chinese.
+Learn through a language you already know. The first course introduces urban Fuzhou speech, a variety of Eastern Min, with Chinese lessons and navigation.
 
 ![The opening card shows the word Fuzhou, its pronunciation and tone contours.](docs/preview.png)
 
@@ -15,6 +15,20 @@ Open card 0001. Listen to the name of the city, 福州. Compare the citation for
 - **No sign-in.** The page stores progress in the current browser. Use 词包与进度 to export a backup before switching browsers. Online and offline progress can be separate.
 
 For offline listening, save `index.html` to your device with its original extension, then open it in a browser. The file includes all audio and is about 21 MB.
+
+## What would you like to learn, and in which language?
+
+The current course teaches **Fuzhou through Mandarin**. You can already import a practice pack for a particular situation via 词包与进度. Each new language pairing needs its own course. Here are three ideas for future contributions.
+
+| Language of instruction | Target | Example goal |
+| --- | --- | --- |
+| English | Fuzhou | Learn how to address relatives and chat at the dinner table |
+| Mandarin | Japanese | Practice 100 phrases for train tickets, transfers and directions |
+| Japanese | Shanghainese | Greet neighbors and order breakfast after moving to Shanghai |
+
+Changing the language of instruction means adapting glosses, pronunciation tips and quiz choices. Changing the target also calls for new vocabulary, recordings cleared for sharing and exercises that teach the sounds of that language.
+
+[Suggest a course](https://github.com/ryccaL/Language101-CN/issues/new?title=Course%20idea). Include your preferred language of instruction, target language, level, situation and approximate number of words or phrases. For example, “English → Fuzhou, complete beginner, 30 phrases to talk to Grandma at Lunar New Year.”
 
 ## Build and check
 
