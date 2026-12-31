@@ -1,0 +1,6 @@
+* text=auto eol=lf
+/index.html -text -diff
+*.pdf binary
+*.png binary
+*.zip binary
+/third_party/** -text

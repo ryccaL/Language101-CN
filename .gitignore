@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.part
+*.log
+.env
+.env.*
+/build/
+/dist/
+/backup.json
+/榕声_*.json
